@@ -1,0 +1,44 @@
+css classes & ids (complete basics ) 
+what are classes &id 
+both class and id are used to 
+
+select html elements 
+
+apply css styles  
+target elemenst in javascript 
+
+
+class 
+
+what is a class 
+
+used for multiple elements 
+reusable 
+most commonly used in real project 
+
+html 
+
+<div class ="box"`1</div>
+<div class="box" 2</div>
+
+css 
+
+.box{
+    background:loghtblue
+    padding:20px
+}
+
+html 
+
+<div class ="box higlight"></div>
+
+
+css 
+
+.box{
+    padding:20px
+}
+
+.higlight{
+    border:2px solid red
+}                

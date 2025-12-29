@@ -1,0 +1,59 @@
+css- intoduction &basics 
+
+what is css 
+
+css= cascading style sheetsb 
+
+css is used to style tml elements 
+
+html=structure 
+css= design/look/layout 
+
+without css website look plain and boring 
+
+example :
+
+.html says :"this is heading"
+.css says :"make it blue center it increase size 
+
+
+
+why css is import 
+css helps you to :
+
+.change colors 
+.change fonts 
+control layout 
+.make wewbsite resposnsive 
+.create  animation 
+
+
+how css works (simple idea )
+
+example 
+
+css 
+h1{
+    color:red
+    font-size:32px
+}
+.h1->selector
+.color->property
+.red->vale
+
+
+ways to add css  
+
+<h1 style="color red:>hello<h1>
+
+2.internal csss 
+
+<style>
+h1{
+    colour:blue
+}
+</style>
+
+3.external css (best practice)
+
+<link rel="stylesheet" herf="style.css">
